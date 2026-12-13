@@ -74,24 +74,23 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="922" height="553" alt="image" src="https://github.com/user-attachments/assets/c0588041-70c9-460d-9c7c-76c1eff297c3" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="638" height="927" alt="image" src="https://github.com/user-attachments/assets/e71a5082-efe8-4fe8-9785-eb1c868ffbcc" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="677" height="361" alt="image" src="https://github.com/user-attachments/assets/74d63b7b-5852-4b3e-a4e0-4ce91d35c5a8" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="675" height="767" alt="image" src="https://github.com/user-attachments/assets/a6f17e2e-2108-4e78-a11e-e8fd0b27e7e9" />
+<img width="625" height="522" alt="image" src="https://github.com/user-attachments/assets/63cdb31d-ed2f-43b0-88b3-39ff3547be67" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Eu considero que pra mim foi fantástico conhecer mais sobre IA e também as ferramentas que podemos usar no dia a dia para evoluir. Cofesso que sempre fiz parte da área de Projeto / Produtos, mas a parte de programação sempre me chamou atenção e agora por aqui podemos conhecer mais e seguir com estudos para evolução de forma mais simples e dinâmica é muito estimulante.
